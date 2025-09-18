@@ -1,0 +1,1 @@
+Source A: Kanjur text, Source B: Historical Chronicle X
